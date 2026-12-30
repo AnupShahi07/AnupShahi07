@@ -1,6 +1,8 @@
 # [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=3b82f6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Anup+Shahi;BCA+Graduate+%F0%9F%8E%93;Associate+at+MPS+Limited+%F0%9F%92%BC)](https://git.io/typing-svg)
 
+<div align="center">
 # :wave: Hi, I'm Anup Shahi
+</div>
 
 <h3 align="center">
   BCA Graduate • Associate at MPS Limited • Technology Enthusiast
