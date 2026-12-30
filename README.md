@@ -1,4 +1,4 @@
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=3b82f6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Anup+Shahi;BCA+Graduate+%F0%9F%8E%93;Associate+at+MPS+Limited+%F0%9F%92%BC;Building+My+Career+in+IT+%F0%9F%9A%80)](https://git.io/typing-svg)
+# [![Typing SVG](https://readme-typing-svg.herokuapp.com?size=30&color=3b82f6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Anup+Shahi;BCA+Graduate+%F0%9F%8E%93;Associate+at+MPS+Limited+%F0%9F%92%BC)](https://git.io/typing-svg)
 
 <h1 align="center">
   <img src="https://user-images.githubusercontent.com/74038190/216120986-f2752ca9-fe82-4aa3-befe-0a58db010d85.png" width="30px" />
