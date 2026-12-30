@@ -14,8 +14,9 @@
 </p>
 
 <p align="center">
-  I am a BCA graduate currently working as an Associate in Proofreading & Data Management at MPS Limited.  
-  I am interested in technology, web development, and data-driven solutions. Alongside my professional work, I continue learning modern technologies and building projects to strengthen my technical skills and grow within the IT industry.
+  I am a BCA graduate currently working as an Associate – Proofreading & Data Management at MPS Limited, where I support academic publishing operations and data management.
+
+I am interested in technology and enjoy exploring different tools, technologies, and digital solutions. I have basic knowledge of HTML, CSS, JavaScript, React.js, and SQL. I like learning new things, experimenting with projects, and continuously expanding my technical knowledge.
 </p>
 
 ---
