@@ -18,26 +18,22 @@
 I am interested in technology and enjoy exploring different tools, technologies, and digital solutions. I have basic knowledge of HTML, CSS, JavaScript, React.js, and SQL. I like learning new things, experimenting with projects, and continuously expanding my technical knowledge.
 </p>
 
----
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/219923809-b86dc415-a0c2-4a38-bc88-ad6cf06395a8.gif" width="400px" alt="coding gif" />
 </p>
 
----
 
 ## <h1><img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="30px" /> About Me</h1>
 
 - 🎓 BCA Graduate from **Doon Business School, Dehradun (2022–2025)**
 - 💼 Currently working as **Associate – Proofreading & Data Management** at **MPS Limited**
-- 💻 Interested in **Technology, Web Development, and Data Analysis**
-- 🌱 Continuously improving my knowledge of **JavaScript, React, Git, and modern web technologies**
+- 💻 Interested in **Technology, Data Management, and Data Analysis**
 - 🚀 Building personal projects to strengthen practical technical skills
 - 📚 Committed to continuous learning and professional growth
 - 🎯 Looking to build a career in the **IT industry**
 - 🧠 *"Fear asks: What if I fail? Regret asks: What if I had tried?"*
 
----
 
 ## 💼 Professional Experience
 
@@ -50,8 +46,6 @@ I am interested in technology and enjoy exploring different tools, technologies,
 * Ensure data accuracy, consistency, and compliance with publisher requirements.
 * Handle large volumes of requests within defined turnaround timelines.
 * Conduct quality control (QC) checks to support data integrity and operational standards.
-
----
 
 ## <h1><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30px"/> Tech & Tools</h1>
 
@@ -71,7 +65,6 @@ I am interested in technology and enjoy exploring different tools, technologies,
   <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
----
 
 ## 🌱 Current Focus
 
@@ -81,7 +74,6 @@ I am interested in technology and enjoy exploring different tools, technologies,
 - Learning modern development workflows
 - Expanding practical IT knowledge
 
----
 
 ## <h1><img src="https://user-images.githubusercontent.com/74038190/216120981-b9507c36-0e04-4469-8e27-c99271b45ba5.png" width="30px"/> Contact</h1>
 
@@ -91,7 +83,6 @@ I am interested in technology and enjoy exploring different tools, technologies,
 - **LinkedIn:** [Anup Shahi](https://www.linkedin.com/in/anupshahi07/)
 - **Portfolio:** [Click Here](https://anupshahi07.vercel.app/)
 
----
 
 ## <div align="center">💝 Thank you for visiting my profile! ❤️</div>
 
