@@ -39,7 +39,7 @@ I am interested in technology and enjoy exploring different tools, technologies,
 
 ### Associate – Proofreading & Data Management  
 **MPS Limited (Contractual)**  
-📅 January 2025 – Present
+📅 January 2026 – Present
 
 * Process and manage publisher requests for journal and editorial data updates.
 * Maintain and update editor information across publishing systems and platforms.
